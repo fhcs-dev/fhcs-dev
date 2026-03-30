@@ -11,6 +11,7 @@
 ## How to reach me?
 
 1. **Email:** henrysilva14@gmail.com
-2. [**Linkedin**](https://www.linkedin.com/in/henrique-costa/)
+2. **Linkedin:** https://www.linkedin.com/in/henrique-costa/
+3. **Portfolio:** https://fhcs-dev.github.io/fhcs-portfolio/
 
 
